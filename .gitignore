@@ -1,5 +1,6 @@
 # Залежності
 node_modules/
+src/
 
 # Логи
 logs/
